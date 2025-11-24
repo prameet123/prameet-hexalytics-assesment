@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "lib": ["ES2023"],
+    "moduleResolution": "node",
+    "rootDir": "src",
+    "outDir": "dist",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true,
+
+    /* Required for TypeORM */
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    /* Node.js 22 module behavior */
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+
+    /* Helpful developer flags */
+    "noImplicitAny": false,
+    "strictNullChecks": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
